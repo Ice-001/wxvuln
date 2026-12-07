@@ -70923,3 +70923,30 @@
 2026-12-06 20:05:56,298 - INFO - 本次无AI安全/数据安全/安全合规类新增文章，跳过钉钉通知
 2026-12-06 20:05:56,298 - INFO - 处理结果: 新增 5 个, 总匹配 5 个, 跳过 7 个
 2026-12-06 20:05:56,298 - INFO - === 执行完成 ===
+2026-12-07 09:36:22,498 - INFO - === 开始执行微信文章归档工具 ===
+2026-12-07 09:36:22,498 - INFO - 数据文件: data.json
+2026-12-07 09:36:22,541 - INFO - 已加载 17506 条历史记录
+2026-12-07 09:36:22,541 - INFO - === 开始今日拉取 ===
+2026-12-07 09:36:22,541 - INFO - 开始获取Doonsec RSS
+2026-12-07 09:36:22,541 - INFO - 目标日期: 2026-12-07
+2026-12-07 09:36:23,271 - INFO - Doonsec RSS请求成功
+2026-12-07 09:36:23,272 - ERROR - Doonsec RSS解析失败: mismatched tag: line 18, column 2
+2026-12-07 09:36:23,272 - INFO - ChainReactors md文件URL: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2026/2026-12-07.md
+2026-12-07 09:36:23,410 - INFO - ChainReactors md文件下载状态码: 404
+2026-12-07 09:36:23,410 - WARNING - ChainReactors md文件下载失败: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2026/2026-12-07.md 状态码: 404
+2026-12-07 09:36:23,410 - INFO - BruceFeIix md文件URL: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2026/2026-12-07.md
+2026-12-07 09:36:23,567 - INFO - BruceFeIix md文件下载状态码: 404
+2026-12-07 09:36:23,567 - WARNING - BruceFeIix md文件下载失败: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2026/2026-12-07.md 状态码: 404
+2026-12-07 09:36:23,567 - INFO - === 开始处理 2026-12-07 的数据 ===
+2026-12-07 09:36:23,567 - INFO - Doonsec原始数据: 0 个
+2026-12-07 09:36:23,567 - INFO - ChainReactors原始数据: 0 个
+2026-12-07 09:36:23,567 - INFO - BruceFeIix原始数据: 0 个
+2026-12-07 09:36:23,567 - INFO - 去重后共 0 个URL待处理，跳过 0 个重复URL
+2026-12-07 09:36:23,567 - INFO - 去重后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 0 个
+2026-12-07 09:36:23,567 - INFO - === 开始关键词过滤 ===
+2026-12-07 09:36:23,568 - INFO - 关键词过滤: 匹配 0 个，跳过 0 个
+2026-12-07 09:36:23,568 - INFO - 关键词过滤后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 0 个
+2026-12-07 09:36:23,568 - INFO - === 更新data.json ===
+2026-12-07 09:36:23,678 - INFO - 已更新data.json，添加了 0 个URL
+2026-12-07 09:36:23,679 - INFO - 处理结果: 新增 0 个, 总匹配 0 个, 跳过 0 个
+2026-12-07 09:36:23,679 - INFO - === 执行完成 ===
