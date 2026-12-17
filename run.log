@@ -71252,3 +71252,35 @@
 2026-12-17 06:58:20,923 - INFO - 已更新data.json，添加了 0 个URL
 2026-12-17 06:58:20,923 - INFO - 处理结果: 新增 0 个, 总匹配 0 个, 跳过 0 个
 2026-12-17 06:58:20,924 - INFO - === 执行完成 ===
+2026-12-17 14:09:34,201 - INFO - === 开始执行微信文章归档工具 ===
+2026-12-17 14:09:34,201 - INFO - 数据文件: data.json
+2026-12-17 14:09:34,239 - INFO - 已加载 17523 条历史记录
+2026-12-17 14:09:34,239 - INFO - === 开始今日拉取 ===
+2026-12-17 14:09:34,239 - INFO - 开始获取Doonsec RSS
+2026-12-17 14:09:34,239 - INFO - 目标日期: 2026-12-17
+2026-12-17 14:09:35,116 - INFO - Doonsec RSS请求成功
+2026-12-17 14:09:35,116 - ERROR - Doonsec RSS解析失败: mismatched tag: line 65, column 2
+2026-12-17 14:09:35,117 - INFO - ChainReactors md文件URL: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2026/2026-12-17.md
+2026-12-17 14:09:35,226 - INFO - ChainReactors md文件下载状态码: 404
+2026-12-17 14:09:35,226 - WARNING - ChainReactors md文件下载失败: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2026/2026-12-17.md 状态码: 404
+2026-12-17 14:09:35,226 - INFO - BruceFeIix md文件URL: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2026/2026-12-17.md
+2026-12-17 14:09:35,342 - INFO - BruceFeIix md文件下载状态码: 200
+2026-12-17 14:09:35,343 - INFO - BruceFeIix获取到 54 个URL
+2026-12-17 14:09:35,343 - INFO - === 开始处理 2026-12-17 的数据 ===
+2026-12-17 14:09:35,343 - INFO - Doonsec原始数据: 0 个
+2026-12-17 14:09:35,343 - INFO - ChainReactors原始数据: 0 个
+2026-12-17 14:09:35,343 - INFO - BruceFeIix原始数据: 54 个
+2026-12-17 14:09:35,343 - INFO - 去重后共 54 个URL待处理，跳过 0 个重复URL
+2026-12-17 14:09:35,343 - INFO - 去重后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 54 个
+2026-12-17 14:09:35,343 - INFO - === 开始关键词过滤 ===
+2026-12-17 14:09:35,345 - INFO - 关键词过滤: 匹配 24 个，跳过 30 个
+2026-12-17 14:09:35,345 - INFO - 关键词过滤后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 24 个
+2026-12-17 14:09:35,348 - INFO - 新增 24 个URL
+2026-12-17 14:09:35,349 - INFO - 已追加内容到报告: md/2026/2026-12/2026-12-17.md
+2026-12-17 14:09:35,349 - INFO - === 更新data.json ===
+2026-12-17 14:09:35,443 - INFO - 已更新data.json，添加了 24 个URL
+2026-12-17 14:09:35,443 - INFO - 开始 send_dingtalk_notification
+2026-12-17 14:09:35,443 - INFO - robot_url 生成结果: True
+2026-12-17 14:09:36,268 - INFO - 分片发送成功: 📢 2026-12-17 安全资讯 (+24篇)
+2026-12-17 14:09:36,269 - INFO - 处理结果: 新增 24 个, 总匹配 24 个, 跳过 30 个
+2026-12-17 14:09:36,269 - INFO - === 执行完成 ===
