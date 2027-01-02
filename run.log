@@ -72167,3 +72167,30 @@
 2027-01-01 19:37:09,946 - INFO - 分片发送成功: 📢 2027-01-01 安全资讯 (+22篇)
 2027-01-01 19:37:09,947 - INFO - 处理结果: 新增 22 个, 总匹配 22 个, 跳过 50 个
 2027-01-01 19:37:09,947 - INFO - === 执行完成 ===
+2027-01-02 07:36:54,396 - INFO - === 开始执行微信文章归档工具 ===
+2027-01-02 07:36:54,397 - INFO - 数据文件: data.json
+2027-01-02 07:36:54,431 - INFO - 已加载 17849 条历史记录
+2027-01-02 07:36:54,431 - INFO - === 开始今日拉取 ===
+2027-01-02 07:36:54,431 - INFO - 开始获取Doonsec RSS
+2027-01-02 07:36:54,431 - INFO - 目标日期: 2027-01-02
+2027-01-02 07:36:55,527 - INFO - Doonsec RSS请求成功
+2027-01-02 07:36:55,527 - ERROR - Doonsec RSS解析失败: mismatched tag: line 65, column 2
+2027-01-02 07:36:55,528 - INFO - ChainReactors md文件URL: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2027/2027-01-02.md
+2027-01-02 07:36:55,593 - INFO - ChainReactors md文件下载状态码: 404
+2027-01-02 07:36:55,593 - WARNING - ChainReactors md文件下载失败: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2027/2027-01-02.md 状态码: 404
+2027-01-02 07:36:55,593 - INFO - BruceFeIix md文件URL: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2027/2027-01-02.md
+2027-01-02 07:36:55,644 - INFO - BruceFeIix md文件下载状态码: 404
+2027-01-02 07:36:55,644 - WARNING - BruceFeIix md文件下载失败: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2027/2027-01-02.md 状态码: 404
+2027-01-02 07:36:55,644 - INFO - === 开始处理 2027-01-02 的数据 ===
+2027-01-02 07:36:55,644 - INFO - Doonsec原始数据: 0 个
+2027-01-02 07:36:55,645 - INFO - ChainReactors原始数据: 0 个
+2027-01-02 07:36:55,645 - INFO - BruceFeIix原始数据: 0 个
+2027-01-02 07:36:55,645 - INFO - 去重后共 0 个URL待处理，跳过 0 个重复URL
+2027-01-02 07:36:55,645 - INFO - 去重后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 0 个
+2027-01-02 07:36:55,645 - INFO - === 开始关键词过滤 ===
+2027-01-02 07:36:55,645 - INFO - 关键词过滤: 匹配 0 个，跳过 0 个
+2027-01-02 07:36:55,645 - INFO - 关键词过滤后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 0 个
+2027-01-02 07:36:55,645 - INFO - === 更新data.json ===
+2027-01-02 07:36:55,726 - INFO - 已更新data.json，添加了 0 个URL
+2027-01-02 07:36:55,726 - INFO - 处理结果: 新增 0 个, 总匹配 0 个, 跳过 0 个
+2027-01-02 07:36:55,726 - INFO - === 执行完成 ===
