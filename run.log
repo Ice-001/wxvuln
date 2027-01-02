@@ -72194,3 +72194,33 @@
 2027-01-02 07:36:55,726 - INFO - 已更新data.json，添加了 0 个URL
 2027-01-02 07:36:55,726 - INFO - 处理结果: 新增 0 个, 总匹配 0 个, 跳过 0 个
 2027-01-02 07:36:55,726 - INFO - === 执行完成 ===
+2027-01-02 18:00:44,031 - INFO - === 开始执行微信文章归档工具 ===
+2027-01-02 18:00:44,031 - INFO - 数据文件: data.json
+2027-01-02 18:00:44,068 - INFO - 已加载 17849 条历史记录
+2027-01-02 18:00:44,069 - INFO - === 开始今日拉取 ===
+2027-01-02 18:00:44,069 - INFO - 开始获取Doonsec RSS
+2027-01-02 18:00:44,069 - INFO - 目标日期: 2027-01-02
+2027-01-02 18:00:45,050 - INFO - Doonsec RSS请求成功
+2027-01-02 18:00:45,050 - ERROR - Doonsec RSS解析失败: mismatched tag: line 65, column 2
+2027-01-02 18:00:45,051 - INFO - ChainReactors md文件URL: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2027/2027-01-02.md
+2027-01-02 18:00:45,169 - INFO - ChainReactors md文件下载状态码: 404
+2027-01-02 18:00:45,169 - WARNING - ChainReactors md文件下载失败: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2027/2027-01-02.md 状态码: 404
+2027-01-02 18:00:45,169 - INFO - BruceFeIix md文件URL: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2027/2027-01-02.md
+2027-01-02 18:00:45,287 - INFO - BruceFeIix md文件下载状态码: 200
+2027-01-02 18:00:45,287 - INFO - BruceFeIix获取到 37 个URL
+2027-01-02 18:00:45,287 - INFO - === 开始处理 2027-01-02 的数据 ===
+2027-01-02 18:00:45,287 - INFO - Doonsec原始数据: 0 个
+2027-01-02 18:00:45,287 - INFO - ChainReactors原始数据: 0 个
+2027-01-02 18:00:45,287 - INFO - BruceFeIix原始数据: 37 个
+2027-01-02 18:00:45,287 - INFO - 去重后共 37 个URL待处理，跳过 0 个重复URL
+2027-01-02 18:00:45,287 - INFO - 去重后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 37 个
+2027-01-02 18:00:45,287 - INFO - === 开始关键词过滤 ===
+2027-01-02 18:00:45,289 - INFO - 关键词过滤: 匹配 7 个，跳过 30 个
+2027-01-02 18:00:45,289 - INFO - 关键词过滤后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 7 个
+2027-01-02 18:00:45,292 - INFO - 新增 7 个URL
+2027-01-02 18:00:45,292 - INFO - 已追加内容到报告: md/2027/2027-01/2027-01-02.md
+2027-01-02 18:00:45,292 - INFO - === 更新data.json ===
+2027-01-02 18:00:45,376 - INFO - 已更新data.json，添加了 7 个URL
+2027-01-02 18:00:45,376 - INFO - 本次无AI安全/数据安全/安全合规类新增文章，跳过钉钉通知
+2027-01-02 18:00:45,376 - INFO - 处理结果: 新增 7 个, 总匹配 7 个, 跳过 30 个
+2027-01-02 18:00:45,376 - INFO - === 执行完成 ===
